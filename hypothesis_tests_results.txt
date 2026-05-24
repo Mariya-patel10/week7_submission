@@ -1,0 +1,105 @@
+HYPOTHESIS TESTS RESULTS
+Week 7 — Statistical Business Analysis
+Submitted by: Mariya Patel | Date: 24 May 2026
+=======================================================
+
+TEST 1: Independent Samples t-test
+---------------------------------------
+Question   : Is there a significant difference in revenue
+             between Laptop and Phone products?
+
+H0 (Null)  : Mean revenue of Laptop = Mean revenue of Phone
+H1 (Alt)   : Mean revenue of Laptop ≠ Mean revenue of Phone
+
+Laptop Mean : Rs.162,050.42
+Phone Mean  : Rs.142,969.70
+t-statistic : 0.5606
+p-value     : 0.5781
+Alpha       : 0.05
+
+Result      : p = 0.5781 > 0.05
+Conclusion  : FAIL TO REJECT H0
+              No statistically significant difference in revenue
+              between Laptop and Phone. Both products perform
+              at a similar revenue level.
+
+=======================================================
+
+TEST 2: Independent Samples t-test
+---------------------------------------
+Question   : Is there a significant difference in revenue
+             between North and South regions?
+
+H0 (Null)  : Mean revenue of North = Mean revenue of South
+H1 (Alt)   : Mean revenue of North ≠ Mean revenue of South
+
+North Mean  : Rs.142,272.68
+South Mean  : Rs.138,438.96
+t-statistic : 0.1303
+p-value     : 0.8968
+Alpha       : 0.05
+
+Result      : p = 0.8968 > 0.05
+Conclusion  : FAIL TO REJECT H0
+              No statistically significant difference between
+              North and South regional revenue.
+
+=======================================================
+
+TEST 3: One-Way ANOVA
+---------------------------------------
+Question   : Is there a significant difference in revenue
+             across all product categories?
+
+H0 (Null)  : Mean revenue is equal across all products
+H1 (Alt)   : At least one product has significantly different revenue
+
+F-statistic : 2.0508
+p-value     : 0.0934
+Alpha       : 0.05
+
+Result      : p = 0.0934 > 0.05
+Conclusion  : FAIL TO REJECT H0
+              No statistically significant difference in revenue
+              across product categories at 95% confidence level.
+              (p is close to 0.05 — borderline result worth monitoring)
+
+=======================================================
+
+TEST 4 (BONUS): Independent Samples t-test — Churn Analysis
+---------------------------------------
+Question   : Do churned customers pay significantly higher
+             monthly charges than retained customers?
+
+H0 (Null)  : Mean charges of Churned = Mean charges of Retained
+H1 (Alt)   : Mean charges of Churned > Mean charges of Retained
+
+Churned Mean  : Rs.150.75
+Retained Mean : Rs.110.91
+t-statistic   : 2.6078
+p-value       : 0.0105
+Alpha         : 0.05
+
+Result      : p = 0.0105 < 0.05
+Conclusion  : REJECT H0 ✓ SIGNIFICANT
+              Churned customers pay significantly higher monthly
+              charges. High billing may be a driver of churn.
+
+=======================================================
+
+REGRESSION SUMMARY
+---------------------------------------
+Model      : Total_Sales ~ Marketing_Spend
+Slope      : 7.7170
+Intercept  : 6706.55
+R-squared  : 0.8440
+p-value    : 0.000000
+
+Interpretation:
+  - R² = 0.8440 means 84.4% of sales variation is explained
+    by marketing spend.
+  - Every Rs.1 increase in marketing spend is associated with
+    Rs.7.72 increase in total sales.
+  - Relationship is HIGHLY SIGNIFICANT (p < 0.001)
+
+=======================================================
